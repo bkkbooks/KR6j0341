@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0341/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說普賢曼拏羅經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1126.xml
+    old_id: T20n1126
+hash: sha256:53cb26ec6a29d387a0dd3455fb783b32ea0bf50d99d854acb150cb495e2a4f48
